@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "WEBP para JPG no clique direito",
+  "version": "4.0",
+  "description": "Converte imagens WEBP para JPG clicando com o botão direito.",
+  "permissions": ["contextMenus", "downloads", "offscreen"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
